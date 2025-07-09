@@ -16,6 +16,8 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from datetime import datetime
 
+import utils.transport
+import utils.session
 today = datetime.today().strftime("%Y-%m-%d")
 
 IMAGE_DIR = "danawa_images"
